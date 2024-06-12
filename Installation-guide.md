@@ -3,7 +3,7 @@
 ***
 
 <div align="center">
-  <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/58195786-4317-4276-ba54-1787551beb5d" alt="KZA_install" width="600">
+  <img src="https://github.com/zatinu322/hta_kazakh_autotranslation/assets/68562524/6db0f7b7-373a-4490-ab9e-ca9b83663e6f" alt="KZA_install" width="600">
 </div>
 
 ***
