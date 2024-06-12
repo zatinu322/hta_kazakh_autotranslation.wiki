@@ -3,7 +3,7 @@
 ***
 
 <div align="center">
-  <img src="https://github.com/zatinu322/hta_kazakh_autotranslation/assets/68562524/ac72d84f-a4dc-4c22-a7ab-6b68e6427119" alt="ISL_feedback_en" width="600">
+  <img src="https://github.com/zatinu322/hta_kazakh_autotranslation/assets/68562524/ac72d84f-a4dc-4c22-a7ab-6b68e6427119" alt="KZA_feedback_en" width="600">
 
 ***
 
@@ -19,7 +19,7 @@
 
   In `#english-zone` channel of the `РАЗНОЕ` category.
 
-* Using the [Issues](https://github.com/zatinu322/ImprovedStoryline/issues) section on GitHub. (bug reports only!)
+* Using the [Issues](https://github.com/zatinu322/hta_kazakh_autotranslation/issues) section on GitHub. (bug reports only!)
 
 ### Rules for bug reports:
 
