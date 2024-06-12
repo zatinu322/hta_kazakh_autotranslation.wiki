@@ -3,7 +3,7 @@
 ***
 
 <div align="center">
-  <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/b4bf89b1-49c1-43af-a846-fd891327568c" alt="ISL_feedback_en" width="600">
+  <img src="https://github.com/zatinu322/hta_kazakh_autotranslation/assets/68562524/ac72d84f-a4dc-4c22-a7ab-6b68e6427119" alt="ISL_feedback_en" width="600">
 
 ***
 
